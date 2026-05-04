@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Activity 4</title>
+
+    <style>
+        /* Base Page Styling */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #A9C9A4, #dfeee0);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Main Container */
+        .container {
+            background-color: white;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            width: 500px;
+        }
+
+        /* Title */
+        h2 {
+            text-align: center;
+            color: #228B22;
+            margin-bottom: 20px;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        /* Labels */
+        label {
+            font-weight: 500;
+            color: #2f4f2f;
+        }
+
+        /* Inputs and Select */
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #A9C9A4;
+            border-radius: 5px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        /* Focus Effect */
+        input:focus,
+        select:focus {
+            border-color: #228B22;
+            box-shadow: 0 0 5px rgba(34, 139, 34, 0.4);
+        }
+
+        /* Radio & Checkbox spacing */
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 5px;
+            margin-top: 5px;
+        }
+
+        /* Buttons */
+        .buttons {
+            text-align: center;
+            padding-top: 15px;
+        }
+
+        button {
+            background-color: #228B22;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #1b6f1b;
+        }
+
+        /* Reset Button */
+        .reset-btn {
+            background-color: #6c8f6c;
+        }
+
+        .reset-btn:hover {
+            background-color: #4f6f4f;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>User Information Form</h2>
+
+    <form action="" method="post">
+        <table>
+            
+            <tr>
+                <td><label for="fname">First Name:</label></td>
+                <td><input type="text" id="fname" name="firstname" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="lname">Last Name:</label></td>
+                <td><input type="text" id="lname" name="lastname" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="age">Age:</label></td>
+                <td><input type="number" id="age" name="age"></td>
+            </tr>
+
+            <tr>
+                <td>Gender:</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Hobbies:</td>
+                <td>
+                    <input type="checkbox" id="hobby1" name="hobby[]" value="reading">
+                    <label for="hobby1">Reading</label><br>
+
+                    <input type="checkbox" id="hobby2" name="hobby[]" value="travelling">
+                    <label for="hobby2">Travelling</label><br>
+
+                    <input type="checkbox" id="hobby3" name="hobby[]" value="gaming">
+                    <label for="hobby3">Gaming</label><br>
+
+                    <input type="checkbox" id="hobby4" name="hobby[]" value="cooking">
+                    <label for="hobby4">Cooking</label><br>
+
+                    <input type="checkbox" id="hobby5" name="hobby[]" value="sports">
+                    <label for="hobby5">Sports</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="year-level">Year Level:</label></td>
+                <td>
+                    <select id="year-level" name="year_level">
+                        <option value="1st-year">1st Year</option>
+                        <option value="2nd-year">2nd Year</option>
+                        <option value="3rd-year">3rd Year</option>
+                        <option value="4th-year">4th Year</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2" class="buttons">
+                    <button type="submit">Submit</button>
+                    <button type="reset" class="reset-btn">Clear</button>
+                </td>
+            </tr>
+
+        </table>
+    </form>
+</div>
+
+</body>
+</html>

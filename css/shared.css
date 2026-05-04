@@ -1,0 +1,191 @@
+/* ============================================================
+   shared.css — Common styles for all pages
+   Machenzie James S. Selim | Portfolio
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cream:        #F7F5F0;
+  --white:        #FFFFFF;
+  --charcoal:     #1C1C1E;
+  --mid:          #5A5A60;
+  --muted:        #9A9AA0;
+  --accent:       #2D6A4F;
+  --accent-light: #E8F5EE;
+  --accent-mid:   #52B788;
+  --border:       #E4E2DC;
+  --serif:        'DM Serif Display', Georgia, serif;
+  --sans:         'DM Sans', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--cream);
+  color: var(--charcoal);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── NAVIGATION ── */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: rgba(247, 245, 240, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  height: 64px;
+}
+
+.nav-logo {
+  font-family: var(--serif);
+  font-size: 20px;
+  color: var(--charcoal);
+  letter-spacing: -0.3px;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--mid);
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: all 0.2s;
+}
+
+.nav-links a:hover {
+  background: var(--white);
+  color: var(--charcoal);
+}
+
+.nav-links a.active {
+  background: var(--charcoal);
+  color: var(--white);
+}
+
+/* ── SHARED SECTION STYLES ── */
+.section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 48px;
+}
+
+.section-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-family: var(--serif);
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  margin-bottom: 40px;
+  color: var(--charcoal);
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: var(--border);
+  margin: 0 0 80px;
+}
+
+/* ── BUTTONS ── */
+.btn-primary {
+  background: var(--charcoal);
+  color: var(--white);
+  border: none;
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 14px;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.2px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background: var(--accent);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: none;
+  color: var(--charcoal);
+  border: 1.5px solid var(--border);
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 14px;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-outline:hover {
+  border-color: var(--charcoal);
+  transform: translateY(-1px);
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--charcoal);
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+  padding: 24px 48px;
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--accent-mid);
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fade-up   { animation: fadeUp 0.6s ease 0.0s both; }
+.fade-up-2 { animation: fadeUp 0.6s ease 0.1s both; }
+.fade-up-3 { animation: fadeUp 0.6s ease 0.2s both; }
+.fade-up-4 { animation: fadeUp 0.6s ease 0.3s both; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  nav { padding: 0 20px; }
+  .section { padding: 60px 24px; }
+}

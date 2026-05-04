@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Machenzie James S. Selim | Contact</title>
+  <link rel="stylesheet" href="css/shared.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+<body>
+
+  <nav>
+    <a class="nav-logo" href="index.html">MJS.</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+  </nav>
+
+  <div class="contact-layout" style="padding-top: 128px;">
+
+    <div class="contact-info">
+      <p class="section-label">Say Hello</p>
+      <h1 class="section-title">Let's get<br>in touch</h1>
+      <p>Whether you have a question, a collaboration idea, or just want to say hi —
+         feel free to reach out. I'll try my best to get back to you!</p>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">✉️</div>
+        <div class="contact-detail-text">
+          <div class="contact-detail-label">Email</div>
+          <div class="contact-detail-val">machenzie.james@gmail.com</div>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">🏫</div>
+        <div class="contact-detail-text">
+          <div class="contact-detail-label">School</div>
+          <div class="contact-detail-val">Cebu Institute of Technology – University</div>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📍</div>
+        <div class="contact-detail-text">
+          <div class="contact-detail-label">Location</div>
+          <div class="contact-detail-val">Cekalco A Lopez St, Balaga Drive,<br>Cebu City, Philippines</div>
+        </div>
+      </div>
+
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d244.07!2d123.8838831!3d10.2998184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33a99fc02649738f%3A0x61fd1c6df55db3d1!2sCekalco%20A%20Lopez%20St%2C%20Balaga%20Drive%20Open%20Basketball%20Court!5e0!3m2!1sen!2sph!4v1700000000000"
+          width="100%"
+          height="220"
+          style="border: 0; border-radius: 12px; display: block;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Machenzie's Location">
+        </iframe>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">⏰</div>
+        <div class="contact-detail-text">
+          <div class="contact-detail-label">Response Time</div>
+          <div class="contact-detail-val">Within 24–48 hours</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap">
+
+      <form id="contactFormInner"
+            action="https://formsubmit.co/machenzie.james@gmail.com"
+            method="POST">
+
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="contact.html?sent=true" />
+        <input type="hidden" name="_subject" id="hiddenSubject" value="New message from Portfolio" />
+        <input type="hidden" name="_template" value="table" />
+
+        <div class="form-group">
+          <label class="form-label" for="contactEmail">Email <span>*</span></label>
+          <input class="form-input" id="contactEmail" name="email" type="text" placeholder="your@email.com" />
+          <div class="form-error-msg" id="emailErr">Please enter a valid email address.</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="contactSubject">Subject <span>*</span></label>
+          <input class="form-input" id="contactSubject" name="subject" type="text" placeholder="What is this about?" />
+          <div class="form-error-msg" id="subjectErr">Subject cannot be empty.</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="contactMessage">Message <span>*</span></label>
+          <textarea class="form-textarea" id="contactMessage" name="message" rows="6"
+            placeholder="Write your message here..."></textarea>
+          <div class="form-error-msg" id="messageErr">Message must be at least 10 characters.</div>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="btn-submit" onclick="handleSubmit()">Send Message</button>
+          <button type="button" class="btn-clear" onclick="clearForm()">Clear</button>
+        </div>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <div class="success-icon">✅</div>
+        <div class="success-title">Message Sent!</div>
+        <p class="success-sub">Thank you for reaching out, I'll get back to you as soon as possible.</p>
+        <button class="btn-reset" onclick="resetForm()">Send Another</button>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 <span>Machenzie James S. Selim</span> — BSIT 1 &middot; CIT-U
+  </footer>
+
+  <script src="js/contact.js"></script>
+</body>
+</html>
